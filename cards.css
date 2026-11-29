@@ -356,3 +356,51 @@
         font-size: 20px;
     }
 }
+
+
+@media (prefers-color-scheme: dark) {
+    .recipe-card,
+    .recipe-hero,
+    .recipe-section-box {
+        background-color: var(--bg-surface);
+        border-color: var(--border-color);
+        color: var(--text-main);
+    }
+
+    .recipe-card-title,
+    .recipe-hero-title,
+    .recipe-section-heading,
+    .recipe-ingredients-list li,
+    .recipe-step-text {
+        color: var(--text-main);
+    }
+
+    .recipe-card-meta,
+    .recipe-badge-time,
+    .recipe-hero-desc,
+    .recipes-status {
+        color: var(--text-muted);
+    }
+
+    .recipe-card-meta,
+    .recipe-section-heading {
+        border-color: var(--border-color);
+    }
+
+    .recipe-page {
+        background-color: var(--bg-body);
+    }
+
+    .recipe-page-topbar {
+        background-color: var(--header-bg);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .recipe-badge-cat,
+    .recipe-step-card {
+        background-color: var(--bg-subtle);
+        border-color: var(--border-color);
+        color: var(--text-main);
+    }
+}
+
