@@ -254,3 +254,44 @@
     cursor: not-allowed;
     transform: none;
 }
+
+
+
+@media (prefers-color-scheme: dark) {
+    .modal-card {
+        background-color: var(--bg-surface);
+        border-color: var(--border-color);
+        color: var(--text-main);
+    }
+
+    .modal-title,
+    .modal-label,
+    .modal-success-title {
+        color: var(--text-main);
+    }
+
+    .modal-subtitle,
+    .modal-text,
+    .modal-success-text {
+        color: var(--text-muted);
+    }
+
+    .modal-input,
+    .modal-textarea,
+    .modal-cat-btn,
+    .modal-social-link {
+        background-color: var(--bg-subtle);
+        border-color: var(--border-color);
+        color: var(--text-main);
+    }
+
+    .modal-cat-btn.active {
+        background-color: var(--bg-subtle-active);
+        border-color: var(--accent);
+    }
+
+    .modal-close {
+        background-color: var(--bg-subtle);
+        color: var(--text-main);
+    }
+}
